@@ -5,8 +5,6 @@ import Produto from './pages/Produto';
 import CadastroProduto from './pages/CadastroProduto';
 import Login from './pages/Login';
 
-import './App.css'
-
 function App() {
 
 

@@ -1,23 +1,24 @@
 import { Link } from 'react-router-dom'
+import '././App.css'
 
 export default function menu() {
     return (
 
         <nav>
 
-            <Link to="/">
+            <Link className='botao' to="/">
                 Início
             </Link>
 
-            <Link to="/produtos">
+            <Link className='botao' to="/produtos">
                 Produtos
             </Link>
 
-            <Link to="/produtos/novo">
+            <Link className='botao' to="/produtos/novo">
                 Novo Produto
             </Link>
 
-            <Link to="/login">
+            <Link className='botao' to="/login">
                 Login
             </Link>
 
