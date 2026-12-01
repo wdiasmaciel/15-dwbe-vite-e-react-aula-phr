@@ -16,6 +16,8 @@ export default function CadastroProduto() {
             categoria: dados.get('categoria').trim(),
             imagem: dados.get('imagem').trim()
         };
+        
+        novoProduto.imagem = 'https://picsum.photos/seed/teclado/400/300';
 
         produtos.push(novoProduto);
         navigate('/produtos');
