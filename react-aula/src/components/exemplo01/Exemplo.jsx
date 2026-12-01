@@ -3,34 +3,43 @@ import {
     Routes,
     Route
 } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 export default function Exemplo() {
 
     return (
+        <>
+            <BrowserRouter>
 
-        <BrowserRouter>
+                <Routes>
 
-            <Routes>
+                    <Route
+                        path="/"
+                        element={<Home />}
+                    />
 
-                <Route
-                    path="/"
-                    element={<Home />}
-                />
+                    <Route
+                        path="/produtos"
+                        element={<Produto />}
+                    />
 
-                <Route
-                    path="/produtos"
-                    element={<Produto />}
-                />
+                    <Route
+                        path="/produtos/novo"
+                        element={<CadastroProduto />}
+                    />
 
-                <Route
-                    path="/produtos/novo"
-                    element={<CadastroProduto />}
-                />
+                </Routes>
 
-            </Routes>
+            </BrowserRouter>
+            <Link to="/produtos">
+                Produtos
+            </Link>
 
-        </BrowserRouter>
-
+            <Link to="/produtos/novo">
+                Novo Produto
+            </Link>
+            
+        </>
     );
 
 }
