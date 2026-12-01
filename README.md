@@ -63,6 +63,14 @@ Na pergunta seguinte, selecione o linter:
 ```text
 ESLint
 ```
+
+Na pergunta seguinte, selecione `NO`:
+
+```text
+ Add Vite DevTools?
+│  ● No
+```
+
 Na pergunta abaixo, pressione a tecla `<ENTER>`, confirmando o `Yes` para a instalação:
 
 ```text
