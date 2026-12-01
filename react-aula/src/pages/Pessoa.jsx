@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import pessoas from '../db/pessoas';
+import '../styles/estilo.css';
 
 export default function Pessoa() {
     return (
@@ -8,7 +9,7 @@ export default function Pessoa() {
 
             <div className="painel">
                 {pessoas.map(pessoa => (
-                    <article key={pessoa.id}>
+                    <article className="card-pessoa" key={pessoa.id}>
                         <h2>{pessoa.nome}</h2>
                         <p>{pessoa.email}</p>
                         <Link

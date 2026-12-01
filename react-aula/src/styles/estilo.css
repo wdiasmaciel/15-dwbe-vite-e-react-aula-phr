@@ -4,6 +4,12 @@
     align-items: center;
 }
 
+.card-pessoa {
+    width: 100%;
+    max-width: 700px;
+    box-sizing: border-box;
+}
+
 .card-produto {
     display: flex;
     gap: 1.5rem;
