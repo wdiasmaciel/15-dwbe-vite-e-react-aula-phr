@@ -12,9 +12,12 @@ export default function Produto() {
             <div className="painel">
                 {
                     produtos.map(produto => (
-                        <Link to={`/produtos/${produto.id}`}>
-                            < CardProduto
-                                key={produto.id}
+                        <Link
+                            className="produto-link"
+                            key={produto.id}
+                            to={`/produtos/${produto.id}`}
+                        >
+                            <CardProduto
                                 nome={produto.nome}
                                 preco={produto.preco}
                                 descricao={produto.descricao}
