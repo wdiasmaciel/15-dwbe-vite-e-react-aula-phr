@@ -34,6 +34,11 @@ function App() {
           />
 
           <Route
+            path="/produtos/:id"
+            element={<DetalhesProduto />}
+          />
+
+          <Route
             path="/Login"
             element={<Login />}
           />
