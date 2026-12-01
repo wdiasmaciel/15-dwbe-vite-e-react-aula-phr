@@ -1,5 +1,10 @@
 import { BrowserRouter, Routes, Route, } from 'react-router-dom';
 import Menu from './components/Menu';
+import Home from './pages/Home';
+import Produto from './pages/Produto';
+import CadastroProduto from './pages/CadastroProduto';
+import Login from './pages/Login';
+
 import './App.css'
 
 function App() {
