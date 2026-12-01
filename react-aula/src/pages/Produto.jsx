@@ -1,9 +1,10 @@
-export default function Produto() {
-    const produtos = ['Monitor', 'Teclado', 'Mouse', 'Carregador', 'Fone']
+import produtos from '../db/produtos'
 
+export default function Produto() {
     return (
         <>
             <h1>Página de Produto</h1>
+
             <h2>Lista de Produtos</h2>
 
             <div className="painel">
