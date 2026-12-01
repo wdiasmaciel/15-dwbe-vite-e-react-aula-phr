@@ -84,6 +84,12 @@ Depois da instalação, entre na pasta do projeto:
 cd react-aula
 ```
 
+Instale o React Router:
+ 
+ ```text
+ npm install react-router-dom
+ ```
+
 ```bash
 npm install
 ```
