@@ -1,45 +1,42 @@
-import {
-    BrowserRouter,
-    Routes,
-    Route
-} from "react-router-dom";
-import { Link } from "react-router-dom";
+import { Routes, Route, Link } from "react-router-dom";
+
+import Home from "./Home";
+import Produto from "./Produto";
+import CadastroProduto from "./CadastroProduto";
 
 export default function Exemplo() {
-
     return (
         <>
-            <BrowserRouter>
+            <nav>
+                <Link className="botao" to="/exemplo01">
+                    Home
+                </Link>
 
-                <Routes>
+                <Link className="botao" to="/exemplo01/produtos">
+                    Produtos
+                </Link>
 
-                    <Route
-                        path="/"
-                        element={<Home />}
-                    />
+                <Link className="botao" to="/exemplo01/produtos/novo">
+                    Novo Produto
+                </Link>
+            </nav>
 
-                    <Route
-                        path="/produtos"
-                        element={<Produto />}
-                    />
+            <Routes>
+                <Route
+                    path="/"
+                    element={<Home />}
+                />
 
-                    <Route
-                        path="/produtos/novo"
-                        element={<CadastroProduto />}
-                    />
+                <Route
+                    path="/produtos"
+                    element={<Produto />}
+                />
 
-                </Routes>
-
-            </BrowserRouter>
-            <Link to="/produtos">
-                Produtos
-            </Link>
-
-            <Link to="/produtos/novo">
-                Novo Produto
-            </Link>
-            
+                <Route
+                    path="/produtos/novo"
+                    element={<CadastroProduto />}
+                />
+            </Routes>
         </>
     );
-
 }

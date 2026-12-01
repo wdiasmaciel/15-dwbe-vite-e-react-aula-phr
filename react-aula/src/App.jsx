@@ -1,23 +1,29 @@
-import { useState } from 'react'
+import { BrowserRouter, Link, Route, Routes } from 'react-router-dom'
 import Exemplo01 from './components/exemplo01/Exemplo.jsx'
 
 import './App.css'
 
 function App() {
-  const [exemplo, setExemplo] = useState('inicio')
-
-  if (exemplo === 'exemplo01') {
-    return <Exemplo01 voltar={() => setExemplo('inicio')} />
-  }
-
   return (
     <>
       <h1>Prática 15</h1>
+      <BrowserRouter>
+        <nav>
+          <Link className="botao" to="/">Início</Link>
+          <Link className="botao" to="/exemplo01">Exemplo 01</Link>
+        </nav>
 
-      <button className="botao" type="button" onClick={() => setExemplo('exemplo01')}>
-        Exemplo 01
-      </button>
-
+        <Routes>
+          <Route
+            path="/"
+            element={<h1>Prática 15</h1>}
+          />
+          <Route
+            path="/exemplo01/*"
+            element={<Exemplo01 />}
+          />
+        </Routes>
+      </BrowserRouter>
     </>
   )
 }
