@@ -8,8 +8,6 @@ export default function Produto() {
 
             <h1>Página de Produto</h1>
 
-            <h2>Lista de Produtos</h2>
-
             <div className="painel">
                 {
                     produtos.map(produto => (
