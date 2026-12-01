@@ -18,7 +18,18 @@ export default function CadastroProduto() {
             imagem: dados.get('imagem').trim()
         };
         
-        novoProduto.imagem = 'https://picsum.photos/seed/teclado/400/300';
+        /*
+         * Math.random() retorna um número entre 0 e 1. 
+         * O método .toString(36) o representa na base 36,
+         * usando dígitos e letras, para formar um seed textual.
+         * Essa representação começa com "0." e o  .slice(2) remove 
+         * esses dois caracteres iniciais. Assim, o URL recebe 
+         * só o seed, por exemplo: 
+         * https://picsum.photos/seed/abc123/400/300.
+         * O 36 indica a base numérica, não o tamanho do texto.
+         * O 2 indica de qual posição começar o recorte.
+        */
+        novoProduto.imagem = `https://picsum.photos/seed/${Math.random().toString(36).slice(2)}/400/300`;
 
         produtos.push(novoProduto);
 
