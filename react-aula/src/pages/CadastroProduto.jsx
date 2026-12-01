@@ -21,7 +21,8 @@ export default function CadastroProduto() {
         novoProduto.imagem = 'https://picsum.photos/seed/teclado/400/300';
 
         produtos.push(novoProduto);
-        
+
+        // Voltar para a página de produtos:
         navigate('/produtos');
     }
 
