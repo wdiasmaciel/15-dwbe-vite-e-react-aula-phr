@@ -14,18 +14,18 @@ export default function Produto() {
                 {
                     produtos.map(produto => (
                         <Link to={`/produtos/${produto.id}`}>
-                        < CardProduto
-                            key = { produto.id }
-                            nome = { produto.title }
-                            preco = { produto.price }
-                            descricao = { produto.description }
-                            categoria = { produto.category }
-                            imagem = { produto.image }
-                        />
+                            < CardProduto
+                                key={produto.id}
+                                nome={produto.title}
+                                preco={produto.price}
+                                descricao={produto.description}
+                                categoria={produto.category}
+                                imagem={produto.image}
+                            />
                         </Link>
-            ))
+                    ))
                 }
-        </div >
+            </div >
         </>
     );
 }
