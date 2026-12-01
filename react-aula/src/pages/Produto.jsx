@@ -1,7 +1,17 @@
 import { Link } from 'react-router-dom';
-import produtos from '../db/produtos'
 import CardProduto from '../components/CardProduto'
 import '../styles/estilo.css';
+
+/*
+ * Em Produto.jsx, produtos é um array carregado como módulo. 
+ * No cadastro, produtos.push(novoProduto) modifica esse mesmo 
+ * array na memória. Ao navegar, Produto.jsx importa e lê o array 
+ * já alterado. Isso não modifica o arquivo produtos.js no disco: 
+ * ao recarregar a aplicação, o novo produto desaparece. Para 
+ * mantê-lo, seria necessário salvar os dados, por exemplo, no 
+ * localStorage ou em um backend. 
+*/
+import produtos from '../db/produtos'
 
 export default function Produto() {
     return (
