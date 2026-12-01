@@ -1,4 +1,4 @@
-import '../../styles/estilo.css';
+import '../styles/estilo.css';
 
 export default function CardProduto({
     nome,

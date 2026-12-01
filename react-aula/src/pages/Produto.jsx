@@ -1,4 +1,5 @@
 import produtos from '../db/produtos'
+import CardProduto from '../components/CardProduto'
 
 export default function Produto() {
     return (
