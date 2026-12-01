@@ -18,7 +18,7 @@ export default function CadastroProduto() {
             imagem: dados.get('imagem').trim()
         };
         
-        /*
+        /* Gerar imagens aleatórias:
          * Math.random() retorna um número entre 0 e 1. 
          * O método .toString(36) o representa na base 36,
          * usando dígitos e letras, para formar um seed textual.
