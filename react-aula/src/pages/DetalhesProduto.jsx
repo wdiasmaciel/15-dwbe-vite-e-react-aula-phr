@@ -16,11 +16,11 @@ export default function DetalhesProduto() {
 
     return (
         <main>
-            <h1>{produto.title}</h1>
-            <img src={produto.image} alt={produto.title} />
-            <p>{produto.description}</p>
-            <p>Categoria: {produto.category}</p>
-            <p>Preço: R$ {Number(produto.price).toFixed(2)}</p>
+            <h1>{produto.nome}</h1>
+            <img src={produto.imagem} alt={produto.nome} />
+            <p>{produto.descricao}</p>
+            <p>Categoria: {produto.categoria}</p>
+            <p>Preço: R$ {Number(produto.preco).toFixed(2)}</p>
             <Link to="/produtos">Voltar para os produtos</Link>
         </main>
     );

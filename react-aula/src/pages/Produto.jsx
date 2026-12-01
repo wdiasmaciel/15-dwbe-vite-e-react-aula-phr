@@ -14,11 +14,11 @@ export default function Produto() {
                         <Link to={`/produtos/${produto.id}`}>
                             < CardProduto
                                 key={produto.id}
-                                nome={produto.title}
-                                preco={produto.price}
-                                descricao={produto.description}
-                                categoria={produto.category}
-                                imagem={produto.image}
+                                nome={produto.nome}
+                                preco={produto.preco}
+                                descricao={produto.descricao}
+                                categoria={produto.categoria}
+                                imagem={produto.imagem}
                             />
                         </Link>
                     ))

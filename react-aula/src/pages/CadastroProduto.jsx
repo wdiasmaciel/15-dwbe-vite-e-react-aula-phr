@@ -1,3 +1,58 @@
+import { useNavigate } from 'react-router-dom';
+import produtos from '../db/produtos';
+
 export default function CadastroProduto() {
-    return (<h1>Página de Cadastro de Produto</h1>);
+    const navigate = useNavigate();
+
+    function cadastrarProduto(event) {
+        event.preventDefault();
+
+        const dados = new FormData(event.currentTarget);
+        const novoProduto = {
+            id: Math.max(0, ...produtos.map(produto => produto.id)) + 1,
+            nome: dados.get('nome').trim(),
+            preco: Number(dados.get('preco')),
+            descricao: dados.get('descricao').trim(),
+            categoria: dados.get('categoria').trim(),
+            imagem: dados.get('imagem').trim()
+        };
+
+        produtos.push(novoProduto);
+        navigate('/produtos');
+    }
+
+    return (
+        <main>
+            <h1>Cadastrar produto</h1>
+
+            <form onSubmit={cadastrarProduto}>
+                <label>
+                    Nome
+                    <input name="nome" type="text" required />
+                </label>
+
+                <label>
+                    Preço
+                    <input name="preco" type="number" min="0.01" step="0.01" required />
+                </label>
+
+                <label>
+                    Descrição
+                    <textarea name="descricao" required />
+                </label>
+
+                <label>
+                    Categoria
+                    <input name="categoria" type="text" required />
+                </label>
+
+                <label>
+                    URL da imagem
+                    <input name="imagem" type="url" required />
+                </label>
+
+                <button type="submit">Cadastrar produto</button>
+            </form>
+        </main>
+    );
 }
