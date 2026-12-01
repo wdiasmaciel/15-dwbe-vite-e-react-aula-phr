@@ -9,6 +9,7 @@ export default function EdicaoPessoa() {
             <p>ID: {id}</p>
             <p>Nome: {nome}</p>
             <p>E-mail: {email}</p>
+            <Link to="/pessoas">Voltar para pessoas</Link>
         </main>
     );
 }
