@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, } from 'react-router-dom';
+import Menu from './components/Menu';
 import './App.css'
 
 function App() {
@@ -10,7 +11,7 @@ function App() {
 
       <BrowserRouter>
 
-        menu();
+        <Menu />
 
         <Routes>
 
@@ -27,6 +28,11 @@ function App() {
           <Route
             path="/produtos/novo"
             element={<CadastroProduto />}
+          />
+
+          <Route
+            path="/Login"
+            element={<Login />}
           />
 
         </Routes>
