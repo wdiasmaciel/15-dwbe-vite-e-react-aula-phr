@@ -1,29 +1,38 @@
-import { BrowserRouter, Link, Route, Routes } from 'react-router-dom'
-import Exemplo01 from './components/exemplo01/Exemplo.jsx'
-
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 import './App.css'
 
 function App() {
+
+
   return (
     <>
       <h1>Prática 15</h1>
+
       <BrowserRouter>
-        <nav>
-          <Link className="botao" to="/">Início</Link>
-          <Link className="botao" to="/exemplo01">Exemplo 01</Link>
-        </nav>
+
+        menu();
 
         <Routes>
+
           <Route
             path="/"
-            element={<h1>Prática 15</h1>}
+            element={<Home />}
           />
+
           <Route
-            path="/exemplo01/*"
-            element={<Exemplo01 />}
+            path="/produtos"
+            element={<Produto />}
           />
+
+          <Route
+            path="/produtos/novo"
+            element={<CadastroProduto />}
+          />
+
         </Routes>
+
       </BrowserRouter>
+
     </>
   )
 }
