@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import produtos from '../db/produtos'
 import CardProduto from '../components/CardProduto'
+import '../styles/estilo.css';
 
 export default function Produto() {
     return (

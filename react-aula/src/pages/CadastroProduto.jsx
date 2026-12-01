@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import produtos from '../db/produtos';
+import '../styles/estilo.css';
 
 export default function CadastroProduto() {
     const navigate = useNavigate();
