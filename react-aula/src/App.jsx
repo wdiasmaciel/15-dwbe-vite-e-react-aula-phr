@@ -4,6 +4,8 @@ import Home from './pages/Home';
 import Produto from './pages/Produto';
 import CadastroProduto from './pages/CadastroProduto';
 import DetalhesProduto from './pages/DetalhesProduto';
+import Pessoa from './pages/Pessoa';
+import EdicaoPessoa from './pages/EdicaoPessoa';
 import Login from './pages/Login';
 
 function App() {
@@ -37,6 +39,16 @@ function App() {
           <Route
             path="/produtos/:id"
             element={<DetalhesProduto />}
+          />
+
+          <Route
+            path="/pessoas"
+            element={<Pessoa />}
+          />
+
+          <Route
+            path="/edicao/:id/:nome/:email"
+            element={<EdicaoPessoa />}
           />
 
           <Route

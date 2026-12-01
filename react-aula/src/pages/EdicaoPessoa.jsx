@@ -1,0 +1,14 @@
+import { useParams } from 'react-router-dom';
+
+export default function EdicaoPessoa() {
+    const { id, nome, email } = useParams();
+
+    return (
+        <main>
+            <h1>Editar pessoa</h1>
+            <p>ID: {id}</p>
+            <p>Nome: {nome}</p>
+            <p>E-mail: {email}</p>
+        </main>
+    );
+}
