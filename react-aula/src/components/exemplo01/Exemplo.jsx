@@ -19,7 +19,7 @@ export default function Exemplo() {
 
                 <Route
                     path="/produtos"
-                    element={<Produtos />}
+                    element={<Produto />}
                 />
 
                 <Route
